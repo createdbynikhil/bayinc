@@ -1,0 +1,6 @@
+<svg width="640" height="180" viewBox="0 0 640 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="180" rx="22" fill="#0B2147"/>
+  <path d="M85 132V48H119.4C136.267 48 148.9 52.2667 157.3 60.8C165.7 69.2 169.9 80.4667 169.9 94.6C169.9 108.733 165.7 120.067 157.3 128.6C148.9 137 136.267 141.2 119.4 141.2H85V132ZM104.8 123.6H118.8C129.867 123.6 138.267 121 144 115.8C149.733 110.467 152.6 103.4 152.6 94.6C152.6 85.8 149.733 78.8 144 73.6C138.267 68.2667 129.867 65.6 118.8 65.6H104.8V123.6Z" fill="white"/>
+  <text x="194" y="90" fill="white" font-family="Manrope, Arial, sans-serif" font-size="44" font-weight="800">BAY INC.</text>
+  <text x="194" y="126" fill="#BFD3F5" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="600">THE TRAVEL COMPANY</text>
+</svg>
